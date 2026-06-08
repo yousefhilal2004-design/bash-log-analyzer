@@ -1,0 +1,8 @@
+INFO Server Started
+INFO User Login
+ERROR Database Failed
+INFO Request Complete
+ERROR Network Timeout
+WARNING Low Memory
+INFO User Logout
+ERROR API Timeout

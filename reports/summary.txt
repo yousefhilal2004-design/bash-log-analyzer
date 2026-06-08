@@ -1,0 +1,6 @@
+Log Analysis Report
+-------------------
+Total Entries: 8
+Errors: 3
+Warnings: 1
+Info: 4
